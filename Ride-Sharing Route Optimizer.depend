@@ -1,0 +1,78 @@
+# depslib dependency file v1.0
+1761237618 source:c:\users\brije\onedrive\desktop\ads project\ride-sharing route optimizer\driver.cpp
+	"Driver.h"
+	<iostream>
+	<string>
+
+1761237731 c:\users\brije\onedrive\desktop\ads project\ride-sharing route optimizer\driver.h
+	<iostream>
+	<string>
+	<vector>
+
+1761308194 source:c:\users\brije\onedrive\desktop\ads project\ride-sharing route optimizer\graph.cpp
+	"Graph.h"
+	<iostream>
+	<vector>
+	<string>
+	<queue>
+	<limits>
+
+1761238797 c:\users\brije\onedrive\desktop\ads project\ride-sharing route optimizer\graph.h
+	<iostream>
+	<climits>
+	<utility>
+	<queue>
+	<climits>
+	<list>
+
+1761237725 source:c:\users\brije\onedrive\desktop\ads project\ride-sharing route optimizer\rider.cpp
+	"Rider.h"
+	<iostream>
+	<vector>
+	<string>
+
+1761237701 c:\users\brije\onedrive\desktop\ads project\ride-sharing route optimizer\rider.h
+	<iostream>
+	<vector>
+	<string>
+
+1761371209 source:c:\users\brije\onedrive\desktop\ads project\ride-sharing route optimizer\main.cpp
+	<iostream>
+	<vector>
+	<map>
+	<string>
+	"Driver.h"
+	"Rider.h"
+	"Graph.h"
+	"DSU.h"
+	<set>
+	"RideManager.h"
+	<limits>
+
+1761241078 source:c:\users\brije\onedrive\desktop\ads project\ride-sharing route optimizer\dsu.cpp
+	"DSU.h"
+	<iostream>
+	<vector>
+	<string>
+
+1761305239 c:\users\brije\onedrive\desktop\ads project\ride-sharing route optimizer\dsu.h
+	<iostream>
+	<vector>
+	<string>
+
+1761308645 source:c:\users\brije\onedrive\desktop\ads project\ride-sharing route optimizer\ridemanager.cpp
+	"RideManager.h"
+	<iostream>
+	<algorithm>
+	<climits>
+	<vector>
+	<string>
+	<limits>
+
+1761305239 c:\users\brije\onedrive\desktop\ads project\ride-sharing route optimizer\ridemanager.h
+	<iostream>
+	<string>
+	"Graph.h"
+	"Driver.h"
+	"DSU.h"
+
